@@ -17,15 +17,17 @@ export const uploadFile = async (req, res) => {
     console.log("Uploading file:", req.file);
 
    const result = await cloudinary.uploader.upload(req.file.path, {
-  resource_type: "auto"
+  resource_type: "auto",
+  folder: "attendance_files"
 });
+console.log("File URL:", result.secure_url);
 
-    const file = await File.create({
-      fileName: req.file.originalname,
-      fileUrl: result.secure_url,
-      teamId: req.body.teamId,
-      uploadedBy: req.user.id
-    });
+   const file = await File.create({
+  fileName: req.file.originalname,
+  fileUrl: `http://localhost:5000/uploads/${req.file.filename}`,
+  teamId: req.body.teamId,
+  uploadedBy: req.user.id
+});
 
     await Activity.create({
       user: req.user.id,
@@ -40,7 +42,7 @@ export const uploadFile = async (req, res) => {
     });
 
   } catch (error) {
-    console.error("UPLOAD ERROR:", error);   // 🔥 VERY IMPORTANT
+    console.error("UPLOAD ERROR:", error);   
     res.status(500).json({
       success: false,
       message: error.message

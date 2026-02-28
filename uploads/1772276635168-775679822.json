@@ -1,0 +1,88 @@
+[{
+  "_id": {
+    "$oid": "6991e84197e6b990e9e65974"
+  },
+  "user": {
+    "$oid": "69918c3951b0de0074048fc0"
+  },
+  "action": "Uploaded file",
+  "file": {
+    "$oid": "6991e84197e6b990e9e65972"
+  },
+  "team": {
+    "$oid": "69918cf851b0de0074048fd9"
+  },
+  "createdAt": {
+    "$date": "2026-02-15T15:37:37.589Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-15T15:37:37.589Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991e87397e6b990e9e659b3"
+  },
+  "user": {
+    "$oid": "69918c9851b0de0074048fc7"
+  },
+  "action": "Uploaded file",
+  "file": {
+    "$oid": "6991e87397e6b990e9e659b1"
+  },
+  "team": {
+    "$oid": "69918cf851b0de0074048fd9"
+  },
+  "createdAt": {
+    "$date": "2026-02-15T15:38:27.508Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-15T15:38:27.508Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991e8d96c15bc45c2afd57a"
+  },
+  "user": {
+    "$oid": "69918c9851b0de0074048fc7"
+  },
+  "action": "Uploaded file",
+  "file": {
+    "$oid": "6991e8d96c15bc45c2afd578"
+  },
+  "team": {
+    "$oid": "69918cf851b0de0074048fd9"
+  },
+  "createdAt": {
+    "$date": "2026-02-15T15:40:09.111Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-15T15:40:09.111Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6991ec052bf60ca0f4b05be2"
+  },
+  "user": {
+    "$oid": "69918c3951b0de0074048fc0"
+  },
+  "action": "Uploaded file",
+  "file": {
+    "$oid": "6991ec052bf60ca0f4b05be0"
+  },
+  "team": {
+    "$oid": "6991ebe22bf60ca0f4b05bca"
+  },
+  "createdAt": {
+    "$date": "2026-02-15T15:53:41.585Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-15T15:53:41.585Z"
+  },
+  "__v": 0
+}]

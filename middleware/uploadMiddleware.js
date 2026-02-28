@@ -4,6 +4,11 @@ import path from "path";
 /* =========================
    STORAGE CONFIG
 ========================= */
+import fs from "fs";
+
+if (!fs.existsSync("uploads")) {
+  fs.mkdirSync("uploads");
+}
 const storage = multer.diskStorage({
   destination: function (req, file, cb) {
     cb(null, "uploads/");
@@ -29,7 +34,14 @@ const fileFilter = (req, file, cb) => {
     "image/png",
     "image/jpg",
     "application/msword",
-    "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "text/html",
+    "text/css",
+    "application/javascript",
+    "text/javascript",
+    "application/json",
+    "text/plain",
+    "application/octet-stream"
   ];
 
   if (allowedTypes.includes(file.mimetype)) {

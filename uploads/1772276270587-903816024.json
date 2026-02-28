@@ -1,0 +1,66 @@
+[{
+  "_id": {
+    "$oid": "6998869abacb6b0aa9cb032f"
+  },
+  "user": {
+    "$oid": "6997e4718c13fec4cb1b0218"
+  },
+  "turf": {
+    "$oid": "69988281c3de4b1ad9de238d"
+  },
+  "date": "2026-02-20",
+  "slot": "6:00 AM",
+  "totalAmount": 950,
+  "status": "cancelled",
+  "createdAt": {
+    "$date": "2026-02-20T16:06:50.323Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-20T16:07:35.400Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69988cc6ce8e0e831d844be6"
+  },
+  "user": {
+    "$oid": "6997e4718c13fec4cb1b0218"
+  },
+  "turf": {
+    "$oid": "69988281c3de4b1ad9de238d"
+  },
+  "date": "2026-02-20",
+  "slot": "6:00 AM",
+  "totalAmount": 950,
+  "status": "confirmed",
+  "createdAt": {
+    "$date": "2026-02-20T16:33:10.609Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-20T16:33:10.609Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69988ef90def9cb28aa6bd8e"
+  },
+  "user": {
+    "$oid": "6997e4718c13fec4cb1b0218"
+  },
+  "turf": {
+    "$oid": "69988281c3de4b1ad9de238e"
+  },
+  "date": "2026-02-20",
+  "slot": "6:00 PM",
+  "totalAmount": 1500,
+  "status": "confirmed",
+  "createdAt": {
+    "$date": "2026-02-20T16:42:33.392Z"
+  },
+  "updatedAt": {
+    "$date": "2026-02-20T16:42:33.392Z"
+  },
+  "__v": 0
+}]
